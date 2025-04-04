@@ -4,8 +4,8 @@
 
 ****あなたの名前を入力して、診断するボタンをおしてください。****
 
-[こちらのリンクから遊べます。](https://yotaro0616.github.io/assessment/assessment.html)
-
 ## 診断結果
 
 [こちら](https://github.com/yotaro0616/assessment/wiki/Results)
+
+## リンク[こちらのリンクから遊べます](https://yotaro0616.github.io/assessment/assessment.html)
