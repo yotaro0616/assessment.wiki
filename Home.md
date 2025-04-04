@@ -6,7 +6,7 @@
 
 ## 診断結果
 
-[こちら](https://github.com/yotaro0616/assessment/wiki/Results)
+[こちら](Results)
 
 ## リンク
 [こちらのリンクから遊べます](https://yotaro0616.github.io/assessment/assessment.html)
